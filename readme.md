@@ -1,6 +1,6 @@
 # Instrukcja konfiguracji nowego projektu C++ (Clang + Ninja + CMake + VSCode)
 
-Poniżej krok po kroku jak skonfigurować nowy projekt na Windows (działa też na Linux/Mac, tylko instalacja narzędzi może się różnić).
+Poniżej krok po kroku jak skonfigurować nowy projekt na Windows.
 
 ---
 
