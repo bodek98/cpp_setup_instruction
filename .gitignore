@@ -1,0 +1,55 @@
+# CMake build directories
+build/
+out/
+bin/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Ninja build files
+*.ninja
+.ninja_deps
+.ninja_log
+
+# VS Code settings
+.vscode/
+
+# Compiled object files/libraries/executables
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.lib
+*.a
+
+# Debug/Release folders (optional)
+Debug/
+Release/
+
+# IDE files
+*.user
+*.suo
+*.opensdf
+*.sdf
+*.ipch
+
+# Backup files
+*~
+*.bak
+*.swp
+
+# Clangd index
+.clangd/
+.clangd-index/
+
+# Miscellaneous
+*.log
+*.tmp
+
+# Cache files
+.cache/
+
+# compile_commands.json (if auto-generated in build dir)
+compile_commands.json
